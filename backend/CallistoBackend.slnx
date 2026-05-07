@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="CallistoBackend/CallistoBackend.csproj" />
+  <Project Path="CallistoCommon/CallistoCommon.csproj" />
+  <Project Path="CallistoManager/CallistoManager.csproj" />
+</Solution>
